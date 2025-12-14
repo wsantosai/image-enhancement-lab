@@ -1,0 +1,518 @@
+{
+  "darkface_04": {
+    "image_name": "darkface_04.png",
+    "original_metrics": {
+      "mean_brightness": 14.302516718106997,
+      "std_contrast": 29.072669917911597,
+      "min_intensity": 0,
+      "max_intensity": 255,
+      "dynamic_range": 255,
+      "entropy": 4.845474720001221
+    },
+    "dark_metrics": {
+      "mean_brightness": 14.302516718106997,
+      "std_contrast": 29.072669917911597,
+      "min_intensity": 0,
+      "max_intensity": 255,
+      "dynamic_range": 255,
+      "entropy": 4.845474720001221
+    },
+    "techniques": {
+      "01_gamma_0.4": {
+        "metrics": {
+          "mean_brightness": 2.7854333847736625,
+          "std_contrast": 14.12766869086417,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 1.2644190788269043
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_04_01_gamma_0.4.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_04_01_gamma_0.4_hist.png"
+      },
+      "02_gamma_0.5": {
+        "metrics": {
+          "mean_brightness": 4.041471193415638,
+          "std_contrast": 17.051869800089705,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 1.6800904273986816
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_04_02_gamma_0.5.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_04_02_gamma_0.5_hist.png"
+      },
+      "03_contrast_stretch": {
+        "metrics": {
+          "mean_brightness": 26.707627314814815,
+          "std_contrast": 51.30165729894413,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 5.571507930755615
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_04_03_contrast_stretch.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_04_03_contrast_stretch_hist.png"
+      },
+      "04_log_transform": {
+        "metrics": {
+          "mean_brightness": 82.85814814814815,
+          "std_contrast": 55.34802807598355,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 6.905649185180664
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_04_04_log_transform.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_04_04_log_transform_hist.png"
+      },
+      "05_hist_eq": {
+        "metrics": {
+          "mean_brightness": 123.00121013374486,
+          "std_contrast": 74.11560240865425,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 4.598679065704346
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_04_05_hist_eq.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_04_05_hist_eq_hist.png"
+      },
+      "06_clahe": {
+        "metrics": {
+          "mean_brightness": 30.703220164609053,
+          "std_contrast": 39.5876595156475,
+          "min_intensity": 2,
+          "max_intensity": 255,
+          "dynamic_range": 253,
+          "entropy": 5.439579010009766
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_04_06_clahe.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_04_06_clahe_hist.png"
+      },
+      "07_brightness_add": {
+        "metrics": {
+          "mean_brightness": 74.21184799382716,
+          "std_contrast": 28.49636696765914,
+          "min_intensity": 60,
+          "max_intensity": 255,
+          "dynamic_range": 195,
+          "entropy": 4.834770679473877
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_04_07_brightness_add.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_04_07_brightness_add_hist.png"
+      },
+      "08_contrast_mult": {
+        "metrics": {
+          "mean_brightness": 25.00446502057613,
+          "std_contrast": 47.576702237590325,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 5.448137283325195
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_04_08_contrast_mult.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_04_08_contrast_mult_hist.png"
+      },
+      "09_combined": {
+        "metrics": {
+          "mean_brightness": 17.15400462962963,
+          "std_contrast": 26.257875296458028,
+          "min_intensity": 1,
+          "max_intensity": 255,
+          "dynamic_range": 254,
+          "entropy": 4.845234394073486
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_04_09_combined.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_04_09_combined_hist.png"
+      }
+    }
+  },
+  "darkface_01": {
+    "image_name": "darkface_01.png",
+    "original_metrics": {
+      "mean_brightness": 5.553932613168724,
+      "std_contrast": 20.238824209125564,
+      "min_intensity": 0,
+      "max_intensity": 255,
+      "dynamic_range": 255,
+      "entropy": 3.409076690673828
+    },
+    "dark_metrics": {
+      "mean_brightness": 5.553932613168724,
+      "std_contrast": 20.238824209125564,
+      "min_intensity": 0,
+      "max_intensity": 255,
+      "dynamic_range": 255,
+      "entropy": 3.409076690673828
+    },
+    "techniques": {
+      "01_gamma_0.4": {
+        "metrics": {
+          "mean_brightness": 1.403888888888889,
+          "std_contrast": 13.8605251601824,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 0.3811604082584381
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_01_01_gamma_0.4.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_01_01_gamma_0.4_hist.png"
+      },
+      "02_gamma_0.5": {
+        "metrics": {
+          "mean_brightness": 1.7158706275720164,
+          "std_contrast": 15.210914364976672,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 0.5823961496353149
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_01_02_gamma_0.5.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_01_02_gamma_0.5_hist.png"
+      },
+      "03_contrast_stretch": {
+        "metrics": {
+          "mean_brightness": 20.411322016460904,
+          "std_contrast": 41.882946440923426,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 5.026061058044434
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_01_03_contrast_stretch.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_01_03_contrast_stretch_hist.png"
+      },
+      "04_log_transform": {
+        "metrics": {
+          "mean_brightness": 48.70916280864198,
+          "std_contrast": 42.01416661547307,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 5.433958053588867
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_01_04_log_transform.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_01_04_log_transform_hist.png"
+      },
+      "05_hist_eq": {
+        "metrics": {
+          "mean_brightness": 105.55816743827161,
+          "std_contrast": 82.33263659790262,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 3.291840076446533
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_01_05_hist_eq.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_01_05_hist_eq_hist.png"
+      },
+      "06_clahe": {
+        "metrics": {
+          "mean_brightness": 16.00190329218107,
+          "std_contrast": 23.18365359940027,
+          "min_intensity": 3,
+          "max_intensity": 255,
+          "dynamic_range": 252,
+          "entropy": 3.38529634475708
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_01_06_clahe.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_01_06_clahe_hist.png"
+      },
+      "07_brightness_add": {
+        "metrics": {
+          "mean_brightness": 65.41901491769548,
+          "std_contrast": 18.826853060162613,
+          "min_intensity": 60,
+          "max_intensity": 255,
+          "dynamic_range": 195,
+          "entropy": 3.385800361633301
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_01_07_brightness_add.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_01_07_brightness_add_hist.png"
+      },
+      "08_contrast_mult": {
+        "metrics": {
+          "mean_brightness": 9.493222736625514,
+          "std_contrast": 28.37324631289264,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 3.7243711948394775
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_01_08_contrast_mult.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_01_08_contrast_mult_hist.png"
+      },
+      "09_combined": {
+        "metrics": {
+          "mean_brightness": 8.944483024691358,
+          "std_contrast": 18.0545853490107,
+          "min_intensity": 2,
+          "max_intensity": 255,
+          "dynamic_range": 253,
+          "entropy": 3.0509531497955322
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_01_09_combined.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_01_09_combined_hist.png"
+      }
+    }
+  },
+  "darkface_03": {
+    "image_name": "darkface_03.png",
+    "original_metrics": {
+      "mean_brightness": 17.459848251028806,
+      "std_contrast": 25.223639378885572,
+      "min_intensity": 0,
+      "max_intensity": 255,
+      "dynamic_range": 255,
+      "entropy": 5.388465881347656
+    },
+    "dark_metrics": {
+      "mean_brightness": 17.459848251028806,
+      "std_contrast": 25.223639378885572,
+      "min_intensity": 0,
+      "max_intensity": 255,
+      "dynamic_range": 255,
+      "entropy": 5.388465881347656
+    },
+    "techniques": {
+      "01_gamma_0.4": {
+        "metrics": {
+          "mean_brightness": 2.2773058127572017,
+          "std_contrast": 16.70595464717458,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 1.1308799982070923
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_03_01_gamma_0.4.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_03_01_gamma_0.4_hist.png"
+      },
+      "02_gamma_0.5": {
+        "metrics": {
+          "mean_brightness": 3.447631172839506,
+          "std_contrast": 18.149942375283356,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 2.2221171855926514
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_03_02_gamma_0.5.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_03_02_gamma_0.5_hist.png"
+      },
+      "03_contrast_stretch": {
+        "metrics": {
+          "mean_brightness": 42.6320859053498,
+          "std_contrast": 49.987511936581754,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 6.600849151611328
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_03_03_contrast_stretch.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_03_03_contrast_stretch_hist.png"
+      },
+      "04_log_transform": {
+        "metrics": {
+          "mean_brightness": 110.79472865226337,
+          "std_contrast": 44.82368275523219,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 7.081747531890869
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_03_04_log_transform.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_03_04_log_transform_hist.png"
+      },
+      "05_hist_eq": {
+        "metrics": {
+          "mean_brightness": 131.39522119341564,
+          "std_contrast": 70.93323491594313,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 5.183513641357422
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_03_05_hist_eq.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_03_05_hist_eq_hist.png"
+      },
+      "06_clahe": {
+        "metrics": {
+          "mean_brightness": 37.88662680041152,
+          "std_contrast": 35.93638458873953,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 6.327211856842041
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_03_06_clahe.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_03_06_clahe_hist.png"
+      },
+      "07_brightness_add": {
+        "metrics": {
+          "mean_brightness": 77.2490367798354,
+          "std_contrast": 23.49794757198742,
+          "min_intensity": 60,
+          "max_intensity": 255,
+          "dynamic_range": 195,
+          "entropy": 5.365108013153076
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_03_07_brightness_add.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_03_07_brightness_add_hist.png"
+      },
+      "08_contrast_mult": {
+        "metrics": {
+          "mean_brightness": 30.418485082304528,
+          "std_contrast": 37.70651907332252,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 6.122804641723633
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_03_08_contrast_mult.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_03_08_contrast_mult_hist.png"
+      },
+      "09_combined": {
+        "metrics": {
+          "mean_brightness": 20.37073688271605,
+          "std_contrast": 24.539141780390672,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 5.383788585662842
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_03_09_combined.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_03_09_combined_hist.png"
+      }
+    }
+  },
+  "darkface_02": {
+    "image_name": "darkface_02.png",
+    "original_metrics": {
+      "mean_brightness": 9.499891975308643,
+      "std_contrast": 29.342713891653332,
+      "min_intensity": 0,
+      "max_intensity": 255,
+      "dynamic_range": 255,
+      "entropy": 3.8804771900177
+    },
+    "dark_metrics": {
+      "mean_brightness": 9.499891975308643,
+      "std_contrast": 29.342713891653332,
+      "min_intensity": 0,
+      "max_intensity": 255,
+      "dynamic_range": 255,
+      "entropy": 3.8804771900177
+    },
+    "techniques": {
+      "01_gamma_0.4": {
+        "metrics": {
+          "mean_brightness": 3.0215072016460907,
+          "std_contrast": 21.054748357241873,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 0.6933808922767639
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_02_01_gamma_0.4.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_02_01_gamma_0.4_hist.png"
+      },
+      "02_gamma_0.5": {
+        "metrics": {
+          "mean_brightness": 3.647281378600823,
+          "std_contrast": 22.823231647725155,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 0.9922673106193542
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_02_02_gamma_0.5.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_02_02_gamma_0.5_hist.png"
+      },
+      "03_contrast_stretch": {
+        "metrics": {
+          "mean_brightness": 15.855661008230452,
+          "std_contrast": 42.85228932881504,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 4.468201160430908
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_02_03_contrast_stretch.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_02_03_contrast_stretch_hist.png"
+      },
+      "04_log_transform": {
+        "metrics": {
+          "mean_brightness": 63.341529063786005,
+          "std_contrast": 48.45027124348546,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 5.991018295288086
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_02_04_log_transform.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_02_04_log_transform_hist.png"
+      },
+      "05_hist_eq": {
+        "metrics": {
+          "mean_brightness": 129.73058127572017,
+          "std_contrast": 71.53407585340858,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 3.6609058380126953
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_02_05_hist_eq.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_02_05_hist_eq_hist.png"
+      },
+      "06_clahe": {
+        "metrics": {
+          "mean_brightness": 21.378789866255143,
+          "std_contrast": 31.264259207319945,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 4.011343479156494
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_02_06_clahe.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_02_06_clahe_hist.png"
+      },
+      "07_brightness_add": {
+        "metrics": {
+          "mean_brightness": 69.1869174382716,
+          "std_contrast": 27.049264258055786,
+          "min_intensity": 60,
+          "max_intensity": 255,
+          "dynamic_range": 195,
+          "entropy": 3.844266176223755
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_02_07_brightness_add.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_02_07_brightness_add_hist.png"
+      },
+      "08_contrast_mult": {
+        "metrics": {
+          "mean_brightness": 15.530695730452674,
+          "std_contrast": 40.53483525932389,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 4.335761070251465
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_02_08_contrast_mult.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_02_08_contrast_mult_hist.png"
+      },
+      "09_combined": {
+        "metrics": {
+          "mean_brightness": 12.573301183127573,
+          "std_contrast": 25.482359899177357,
+          "min_intensity": 0,
+          "max_intensity": 255,
+          "dynamic_range": 255,
+          "entropy": 3.4886772632598877
+        },
+        "image_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/images/processed/darkface_02_09_combined.jpg",
+        "histogram_path": "/Users/william-santos/Documents/UNIR/Visio\u0301n Artificial/image-enhancement-lab/results/histograms/darkface_02_09_combined_hist.png"
+      }
+    }
+  }
+}
